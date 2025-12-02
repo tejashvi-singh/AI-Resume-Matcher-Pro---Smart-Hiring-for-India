@@ -1,0 +1,68 @@
+{
+  "name": "ai-resume-matcher-pro",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "lucide-react": "^0.294.0",
+    "recharts": "^2.10.3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.55.0",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "vite": "^5.0.8"
+  }
+}
+```
+
+---
+
+### **Step 4: Project Folder Structure**
+
+Create this structure:
+```
+ai-resume-matcher-pro/
+├── public/
+├── src/
+│   ├── components/
+│   │   └── Auth/
+│   │       ├── Login.jsx
+│   │       └── Signup.jsx
+│   ├── pages/
+│   │   └── DashboardPage.jsx
+│   ├── services/
+│   │   ├── authService.js
+│   │   ├── aiService.js
+│   │   └── storageService.js
+│   ├── utils/
+│   │   ├── constants.js
+│   │   └── helpers.js
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── vite.config.js
+```
+
+---
+
+### **Step 5: Copy All Files I Created**
+
+I've already created these files in:
+```
+/Users/tejasrajput/Documents/ai-resume-matcher-pro/
